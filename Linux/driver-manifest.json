@@ -1,0 +1,134 @@
+{
+  "ubuntu": {
+    "tools": [
+      "apt-get",
+      "apt-cache",
+      "dpkg-query"
+    ],
+    "firmware_candidates": {
+      "wifi": [
+        "linux-firmware-intel-wireless",
+        "linux-firmware"
+      ],
+      "bluetooth": [
+        "linux-firmware-intel-wireless",
+        "linux-firmware"
+      ],
+      "ethernet": [
+        "linux-firmware-realtek",
+        "linux-firmware"
+      ],
+      "graphics": [
+        "linux-firmware-intel-graphics",
+        "linux-firmware"
+      ],
+      "audio": [
+        "firmware-sof-signed"
+      ]
+    }
+  },
+  "debian": {
+    "tools": [
+      "apt-get",
+      "apt-cache",
+      "dpkg-query"
+    ],
+    "firmware_candidates": {
+      "wifi": [
+        "firmware-iwlwifi"
+      ],
+      "bluetooth": [
+        "firmware-iwlwifi"
+      ],
+      "ethernet": [
+        "firmware-realtek"
+      ],
+      "graphics": [
+        "firmware-intel-graphics",
+        "firmware-misc-nonfree"
+      ],
+      "audio": [
+        "firmware-sof-signed"
+      ]
+    }
+  },
+  "arch": {
+    "tools": [
+      "pacman"
+    ],
+    "firmware_candidates": {
+      "wifi": [
+        "linux-firmware-intel",
+        "linux-firmware"
+      ],
+      "bluetooth": [
+        "linux-firmware-intel",
+        "linux-firmware"
+      ],
+      "ethernet": [
+        "linux-firmware-realtek",
+        "linux-firmware"
+      ],
+      "graphics": [
+        "linux-firmware-intel",
+        "linux-firmware"
+      ],
+      "audio": [
+        "sof-firmware"
+      ]
+    }
+  },
+  "fedora": {
+    "tools": [
+      "dnf",
+      "rpm"
+    ],
+    "firmware_candidates": {
+      "wifi": [
+        "iwlwifi-mvm-firmware",
+        "linux-firmware"
+      ],
+      "bluetooth": [
+        "linux-firmware"
+      ],
+      "ethernet": [
+        "realtek-firmware",
+        "linux-firmware"
+      ],
+      "graphics": [
+        "intel-gpu-firmware",
+        "linux-firmware"
+      ],
+      "audio": [
+        "alsa-sof-firmware"
+      ]
+    }
+  },
+  "suse": {
+    "tools": [
+      "zypper",
+      "rpm"
+    ],
+    "firmware_candidates": {
+      "wifi": [
+        "kernel-firmware-iwlwifi",
+        "kernel-firmware-all"
+      ],
+      "bluetooth": [
+        "kernel-firmware-bluetooth",
+        "kernel-firmware-all"
+      ],
+      "ethernet": [
+        "kernel-firmware-realtek",
+        "kernel-firmware-all"
+      ],
+      "graphics": [
+        "kernel-firmware-i915",
+        "kernel-firmware-all"
+      ],
+      "audio": [
+        "sof-firmware"
+      ]
+    }
+  }
+}
