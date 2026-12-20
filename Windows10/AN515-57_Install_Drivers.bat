@@ -3,7 +3,6 @@ setlocal EnableExtensions DisableDelayedExpansion
 title Acer Nitro AN515-57 - Driver Setup
 cd /d "%~dp0"
 set "ROOT=%~dp0AN515-57_Windows10_x64_Drivers"
-if exist "%~dp001_Core\" set "ROOT=%~dp0"
 set "ARCH64=0"
 if /i "%PROCESSOR_ARCHITECTURE%"=="AMD64" set "ARCH64=1"
 if /i "%PROCESSOR_ARCHITEW6432%"=="AMD64" set "ARCH64=1"
@@ -19,33 +18,22 @@ echo ==============================================================
 echo Run on THIS model only. Connect AC power and back up your files.
 echo This uses Acer's exact archived installers, not a generic updater.
 echo.
-echo 1. Download missing recommended packages, then launch installers.
-echo 2. Launch recommended installers from downloaded ZIPs only.
-echo 3. Download ALL 30 archives without installing anything.
-echo 4. Exit
-echo.
-set "MODE="
-set /p "MODE=Choose 1, 2, 3 or 4: "
-if "%MODE%"=="4" exit /b 0
-if "%MODE%"=="1" goto begin
-if "%MODE%"=="2" goto begin
-if "%MODE%"=="3" goto begin
-echo Invalid selection.
-pause
-exit /b 1
-
-:begin
+echo Selected packages will be downloaded from Acer and installed in order.
+powershell.exe -NoProfile -Command "$ErrorActionPreference='Stop'; $os=Get-CimInstance Win32_OperatingSystem; if ($os.ProductType -ne 1 -or [int]$os.BuildNumber -ge 22000 -or [int]$os.BuildNumber -lt 10240 -or (Get-CimInstance Win32_ComputerSystem).Model -notmatch 'AN515-57(?![0-9])') {exit 1}"
+if errorlevel 1 (
+  echo Cannot confirm Windows 10 and Acer AN515-57. Check PowerShell and WMI.
+  pause
+  exit /b 1
+)
 set "OPTIONAL=N"
 set "THUNDER=N"
 set "RST=N"
-if "%MODE%"=="3" goto prepare
 echo.
 echo Right-click this BAT and select Run as administrator for installation.
 fltmc >nul 2>nul
 if errorlevel 1 powershell.exe -NoProfile -Command "if (([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)) { exit 0 } else { exit 1 }" >nul 2>nul
 if errorlevel 1 (
   echo Administrator access could not be confirmed. Reopen this BAT as administrator.
-  echo For downloading only, select option 3.
   pause
   exit /b 1
 )
@@ -69,16 +57,8 @@ if not exist "%ROOT%" (
   exit /b 1
 )
 set "LOG=%ROOT%\install-session.log"
->>"%LOG%" echo ==== %DATE% %TIME% mode %MODE% ====
+>>"%LOG%" echo ==== %DATE% %TIME% ====
 set "FAILED=0"
-set "PHASE=FETCH"
-echo.
-echo Checking and downloading archives...
-call :iterate
-if "%MODE%"=="3" goto finish
-echo.
-echo Starting the known Acer installers. Close each installer before proceeding.
-set "PHASE=INSTALL"
 call :iterate
 goto finish
 
@@ -97,7 +77,6 @@ for /f "tokens=2-8 delims=|" %%A in ('findstr /b /l /c:"::PKG|" "%~f0"') do (
 exit /b 0
 
 :process
-if "%MODE%"=="3" goto chosen
 if "%CATEGORY%"=="ALT" exit /b 0
 if "%CATEGORY%"=="OPTIONAL" if /i not "%OPTIONAL%"=="Y" exit /b 0
 if "%CATEGORY%"=="HW" if /i not "%THUNDER%"=="Y" exit /b 0
@@ -109,20 +88,6 @@ if "%CATEGORY%"=="RSTAPP" if /i not "%OPTIONAL%"=="Y" exit /b 0
 :chosen
 set "ARCHIVE=%ROOT%\%GROUP%\%FILENAME%"
 if not exist "%ROOT%\%GROUP%" mkdir "%ROOT%\%GROUP%"
-if not exist "%ARCHIVE%" if exist "%~dp0%FILENAME%" set "ARCHIVE=%~dp0%FILENAME%"
-if not exist "%ARCHIVE%" if exist "%ROOT%\%FILENAME%" set "ARCHIVE=%ROOT%\%FILENAME%"
-if "%PHASE%"=="INSTALL" goto install
-if exist "%ARCHIVE%" (
-  echo Checking %FILENAME%
-  call :verify
-  if not errorlevel 1 exit /b 0
-  echo Archive failed its SHA-256 check. Remove or replace it manually.
-  goto fail
-)
-if "%MODE%"=="2" (
-  echo Missing: %FILENAME%
-  goto fail
-)
 echo Downloading %FILENAME%
 where curl.exe >nul 2>nul
 if errorlevel 1 goto usepowershell
@@ -147,12 +112,6 @@ if errorlevel 1 (
   goto fail
 )
 echo Verified: %FILENAME%
-exit /b 0
-
-:install
-if not exist "%ARCHIVE%" goto fail
-call :verify
-if errorlevel 1 goto fail
 set "DEST=%ROOT%\Extracted\%FILENAME:~0,-4%"
 set "EXEC=%DEST%\%ENTRY%"
 if exist "%DEST%" (
@@ -239,12 +198,8 @@ echo.
 echo Driver folder: "%ROOT%"
 echo Log: "%LOG%"
 echo Failures or missing packages: %FAILED%
-if "%MODE%"=="3" (
-  echo Download-only mode complete. Run again and select option 2 to install.
-) else (
   echo Installation launches complete. Installer return codes do not prove
   echo every device is installed. Restart manually, then check Device Manager.
-)
 echo Tiny10 may lack services, Store/AppX components or runtimes required by utilities.
 pause
 if "%FAILED%"=="0" exit /b 0

@@ -1,0 +1,15 @@
+{
+  "model": "AN515-57",
+  "system": "Windows 11 x64",
+  "source": "Windows Update Agent",
+  "criteria": "IsInstalled=0 and IsHidden=0 and Type='Driver'",
+  "support": "https://www.acer.com/pl-pl/support/product-support/AN515-57/downloads",
+  "categories": [
+    "Chipset, Serial IO and thermal management",
+    "Ethernet, Wi-Fi and Bluetooth",
+    "Touchpad and airplane mode",
+    "Intel and NVIDIA graphics",
+    "Realtek audio",
+    "NitroSense and Quick Access (manual)"
+  ]
+}
