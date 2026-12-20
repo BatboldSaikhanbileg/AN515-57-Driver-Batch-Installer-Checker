@@ -1,0 +1,212 @@
+[
+  {
+    "group": "01_Core",
+    "filename": "Chipset_intel_10.1.34.8_W10x64_A.zip",
+    "description": "Intel chipset",
+    "size": "3.82 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/Chipset/Chipset_intel_10.1.34.8_W10x64_A.zip?acerid=637558935044634833&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "01_Core",
+    "filename": "IO Drivers_Intel_30.100.2042.1_W10x64_A.zip",
+    "description": "Intel Serial IO (before touchpad)",
+    "size": "326.04 KB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/IO%20Drivers/IO%20Drivers_Intel_30.100.2042.1_W10x64_A.zip?acerid=637558915649120423&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "01_Core",
+    "filename": "DPTF_Intel_8.7.10402.18389_W10x64_A.zip",
+    "description": "Intel thermal and power",
+    "size": "7.34 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/DPTF/DPTF_Intel_8.7.10402.18389_W10x64_A.zip?acerid=637558902496345400&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "01_Core",
+    "filename": "Intel GNA_Intel_2.00.00.1097_W10x64_A.zip",
+    "description": "Intel GNA",
+    "size": "266.75 KB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/Intel%20GNA/Intel%20GNA_Intel_2.00.00.1097_W10x64_A.zip?acerid=637558919545733986&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "02_Network",
+    "filename": "LAN_Killer_10.47.121.2021_W10x64_A.zip",
+    "description": "Killer wired Ethernet",
+    "size": "23.38 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/Lan/LAN_Killer_10.47.121.2021_W10x64_A.zip?acerid=637558934231078045&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "02_Network",
+    "filename": "Wireless LAN_Killer_22.40.0.7_W10x64_A.zip",
+    "description": "Killer Wi-Fi",
+    "size": "44.33 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/Wireless%20LAN/Wireless%20LAN_Killer_22.40.0.7_W10x64_A.zip?acerid=637558969135279295&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "02_Network",
+    "filename": "Bluetooth_Killer_22.40.0.2_W10x64_A.zip",
+    "description": "Killer Bluetooth",
+    "size": "50.21 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/Bluetooth/Bluetooth_Killer_22.40.0.2_W10x64_A.zip?acerid=637558901550335376&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "03_Storage",
+    "filename": "IRST_Intel_18.3.0.1003_W10x64_A.zip",
+    "description": "Intel RST; use if matching storage controller",
+    "size": "4.02 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/IRST/IRST_Intel_18.3.0.1003_W10x64_A.zip?acerid=638058212164835695&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "04_Input",
+    "filename": "Airplane Mode_Acer_1.0.0.5_W10x64_A.zip",
+    "description": "Acer airplane mode",
+    "size": "26.3 KB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/Airplane%20Mode/Airplane%20Mode_Acer_1.0.0.5_W10x64_A.zip?acerid=637558874265000647&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "04_Input",
+    "filename": "TouchPad_ELANTECH_13.6.19.2_W10x64_A.zip",
+    "description": "Elantech touchpad option",
+    "size": "1.62 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/TouchPad/TouchPad_ELANTECH_13.6.19.2_W10x64_A.zip?acerid=637558951560404316&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "04_Input",
+    "filename": "TouchPad_Synaptics_19.0.25.10_W10x64_A.zip",
+    "description": "Synaptics touchpad option",
+    "size": "665.3 KB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/TouchPad/TouchPad_Synaptics_19.0.25.10_W10x64_A.zip?acerid=637558951779723483&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "05_Graphics",
+    "filename": "VGA_Intel_27.20.100.9565_W10x64_A.zip",
+    "description": "Intel graphics",
+    "size": "437.32 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/VGA/VGA_Intel_27.20.100.9565_W10x64_A.zip?acerid=637647872084808385&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "05_Graphics",
+    "filename": "VGA_NVIDIA_27.21.14.6179_W10x64_A.zip",
+    "description": "NVIDIA RTX 3060 laptop GPU",
+    "size": "617.13 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/VGA/VGA_NVIDIA_27.21.14.6179_W10x64_A.zip?acerid=637601208769441702&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "06_Audio",
+    "filename": "Audio_Realtek_6.0.9132.1_W10x64_A.zip",
+    "description": "Realtek audio",
+    "size": "1.06 GB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/Audio/Audio_Realtek_6.0.9132.1_W10x64_A.zip?acerid=637558898932183928&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "07_Other_Hardware",
+    "filename": "Thunderbolt_Intel_1.41.1094.0_W10x64_A.zip",
+    "description": "Intel Thunderbolt, if supported",
+    "size": "1.45 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/Thunderbolt/Thunderbolt_Intel_1.41.1094.0_W10x64_A.zip?acerid=637558950239661786&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "07_Other_Hardware",
+    "filename": "Turbo Boost_Intel_2108.100.0.1053_W10x64_A.zip",
+    "description": "Acer-listed Intel Turbo Boost package",
+    "size": "716 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/Turbo%20Boost/Turbo%20Boost_Intel_2108.100.0.1053_W10x64_A.zip?acerid=637558967503627803&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "08_Optional_Utilities",
+    "filename": "Audio Console_Realtek_1.20.238.0_W10x64_A.zip",
+    "description": "Realtek Audio Console",
+    "size": "9.29 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/Audio%20Console/Audio%20Console_Realtek_1.20.238.0_W10x64_A.zip?acerid=637558899745359609&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "08_Optional_Utilities",
+    "filename": "IRST Utility_Intel_18.1.1014.0_W10x64_A.zip",
+    "description": "RST utility",
+    "size": "33.37 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/IRST%20Utility/IRST%20Utility_Intel_18.1.1014.0_W10x64_A.zip?acerid=637558920934950179&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "08_Optional_Utilities",
+    "filename": "Thunderbolt Utility_Intel_1.0.30.0_W10x64_A.zip",
+    "description": "Thunderbolt utility",
+    "size": "28.27 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/Thunderbolt%20Utility/Thunderbolt%20Utility_Intel_1.0.30.0_W10x64_A.zip?acerid=637558951062356178&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "08_Optional_Utilities",
+    "filename": "VGA Utility_Intel_1.100.3282.0_W10x64_A.zip",
+    "description": "Intel graphics utility",
+    "size": "118.25 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/VGA%20Utility/VGA%20Utility_Intel_1.100.3282.0_W10x64_A.zip?acerid=637558918878296771&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "08_Optional_Utilities",
+    "filename": "VGA Utility_NVIDIA_8.1.958.0_W10x64_A.zip",
+    "description": "NVIDIA graphics utility",
+    "size": "8.16 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/VGA%20Utility/VGA%20Utility_NVIDIA_8.1.958.0_W10x64_A.zip?acerid=637558949490200564&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "08_Optional_Utilities",
+    "filename": "Wireless LAN_Killer_2.3.1513_W10x64_A.zip",
+    "description": "Killer suite",
+    "size": "21.28 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/Wireless%20LAN/Wireless%20LAN_Killer_2.3.1513_W10x64_A.zip?acerid=637558933063227445&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "08_Optional_Utilities",
+    "filename": "Wireless LAN_Killer_2.2.3314.0_W10x64_A.zip",
+    "description": "Killer control center",
+    "size": "68.66 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/Wireless%20LAN/Wireless%20LAN_Killer_2.2.3314.0_W10x64_A.zip?acerid=637558971295779649&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "08_Optional_Utilities",
+    "filename": "XPERI DTS Utility_XPERI_2020.4.45.0_W10x64_A.zip",
+    "description": "DTS sound",
+    "size": "364.77 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/XPERI%20DTS%20Utility/XPERI%20DTS%20Utility_XPERI_2020.4.45.0_W10x64_A.zip?acerid=637558914977251053&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "08_Optional_Utilities",
+    "filename": "XPERI DTS Utility_XPERI_1.10.1.0_W10x64_A.zip",
+    "description": "DTS console",
+    "size": "99.99 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/XPERI%20DTS%20Utility/XPERI%20DTS%20Utility_XPERI_1.10.1.0_W10x64_A.zip?acerid=637558905843873593&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "08_Optional_Utilities",
+    "filename": "VGA_NVIDIA_3.21.0.36_W10x64_A.zip",
+    "description": "Legacy GeForce Experience",
+    "size": "260.72 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/VGA/VGA_NVIDIA_3.21.0.36_W10x64_A.zip?acerid=637558941648400997&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "09_Acer_Apps",
+    "filename": "Nitro Sense_Acer_3.01.3056_W10x64_A.zip",
+    "description": "NitroSense",
+    "size": "27.81 MB",
+    "url": "https://global-download.acer.com/GDFiles/Application/Nitro%20Sense/Nitro%20Sense_Acer_3.01.3056_W10x64_A.zip?acerid=639143385904591528&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "09_Acer_Apps",
+    "filename": "Quick Access_Acer_3.00.3038_W10x64_A.zip",
+    "description": "Acer Quick Access",
+    "size": "28.87 MB",
+    "url": "https://global-download.acer.com/GDFiles/Application/Quick%20Access/Quick%20Access_Acer_3.00.3038_W10x64_A.zip?acerid=637788500082979081&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "09_Acer_Apps",
+    "filename": "Acer Care Center_Acer_4.00.3060_W10x64_A.zip",
+    "description": "Acer Care Center",
+    "size": "76.08 MB",
+    "url": "https://global-download.acer.com/GDFiles/Application/Acer%20Care%20Center/Acer%20Care%20Center_Acer_4.00.3060_W10x64_A.zip?acerid=639160652761275099&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  },
+  {
+    "group": "10_Alternate",
+    "filename": "VGA_Intel_27.20.100.9365_W10x64_A.zip",
+    "description": "Alternative older Intel UMA graphics; normally use newer Intel graphics above",
+    "size": "438.54 MB",
+    "url": "https://global-download.acer.com/GDFiles/Driver/VGA/VGA_Intel_27.20.100.9365_W10x64_A.zip?acerid=637558931461907049&Step1=&Step2=&Step3=NITRO%20AN515-57&OS=ALL&LC=pl&BC=ACER&SC=EMEA_20"
+  }
+]
