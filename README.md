@@ -7,7 +7,6 @@ Check for missing drivers, review device errors and install drivers online on Wi
 | [Windows 10 BAT](Windows10/AN515-57_Install_Drivers.bat) | [Windows 10 x64 guide](Windows10/) |
 | [Windows 11 BAT](Windows11/AN515-57_Install_Drivers.bat) | [Windows 11 x64 guide](Windows11/) |
 | [Universal Linux script](Linux/AN515-57_Install_Drivers.sh) | [Distribution matrix and instructions](Linux/) |
-| [Ubuntu shell script](Ubuntu/AN515-57_Install_Drivers.sh) | [Ubuntu and derivatives guide](Ubuntu/) |
 
 ## Linux
 
